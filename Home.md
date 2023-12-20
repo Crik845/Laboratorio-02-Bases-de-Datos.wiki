@@ -18,6 +18,8 @@ Este documento tiene como finalidad mostrar en mejor calidad y orden los distint
 
 ### References
 
-VP Online - Online Drawing Tool. (2019). Visual-Paradigm.com. https://online.visual-paradigm.com/w/uwcnsljs/diagrams/#diagram:workspace=uwcnsljs&proj=0&id=6&type=ChenEntityRelationshipDiagram&width=11&height=8.5&unit=inch&gallery=/repository/7df8465a-3aa3-4660-8682-ed1b94010e47.xml
+Visual Paradigm Online. (2023). Visual-Paradigm.com. https://online.visual-paradigm.com/w/uwcnsljs/drive/#infoart:proj=0&dashboard
+
+‌
 
 ‌
