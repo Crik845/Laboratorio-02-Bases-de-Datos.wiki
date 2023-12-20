@@ -1,6 +1,6 @@
 # **Bienvenido al portal del laboratorio 02 de Bases de Datos**
 
-Este documento tiene como finalidad mostrar en mejor calidad y orden los distintos diagramas de Chen desarrollados para el segundo laboratorio del curso de Bases de Datos Gr1 por lo responsables (sección de contributores), dirigido por el profesor Luis Pablo Soto Chaves.
+Este documento tiene como finalidad mostrar en mejor calidad y orden los distintos diagramas de Chen desarrollados para el segundo laboratorio del curso de Bases de Datos Gr1 por lo responsables (sección de integrantes), dirigido por el profesor Luis Pablo Soto Chaves.
 
 ## Index
 
@@ -12,11 +12,11 @@ Este documento tiene como finalidad mostrar en mejor calidad y orden los distint
 - [Algorithms](https://github.com/Vivallo04/MathSockets/wiki/Algorithms)
 - [Bugs](https://github.com/Vivallo04/MathSockets/wiki/Bugs)
 
-## Contributors
+## Integrantes
 1. Cristian Montero @Crik845
 2. Lorenzo Montero
 
-### References
+### Referencias
 
 Visual Paradigm Online. (2023). Visual-Paradigm.com. https://online.visual-paradigm.com/w/uwcnsljs/drive/#infoart:proj=0&dashboard
 
