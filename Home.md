@@ -10,9 +10,9 @@ Este documento tiene como finalidad mostrar en mejor calidad y orden los distint
 - [Diagrama de Orador](https://github.com/Crik845/Laboratorio-02-Bases-de-Datos/blob/main/Orador.png?raw=true)
 - [Diagrama de Participante](https://github.com/Crik845/Laboratorio-02-Bases-de-Datos/blob/main/Participante.png?raw=true)
 - [Diagrama de patrocinador](https://github.com/Crik845/Laboratorio-02-Bases-de-Datos/blob/main/Patrocinador.png?raw=true)
-- [Bugs](https://github.com/Vivallo04/MathSockets/wiki/Bugs)
-- [Bugs](https://github.com/Vivallo04/MathSockets/wiki/Bugs)
-- [Bugs](https://github.com/Vivallo04/MathSockets/wiki/Bugs)
+- [Diagrama de Responsable](https://github.com/Crik845/Laboratorio-02-Bases-de-Datos/blob/main/Responsable.png?raw=true)
+- [Diagrama de Sala](https://github.com/Crik845/Laboratorio-02-Bases-de-Datos/blob/main/Sala.png?raw=true)
+
 
 ## Integrantes
 1. Cristian Montero @Crik845
