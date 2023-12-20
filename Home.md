@@ -1,6 +1,6 @@
-# **Welcome to the MathSockets wiki!**
+# **Bienvenido al portal del laboratorio 02 de Bases de Datos**
 
-This document is the official documentation for the game Math Sockets. It explains the architecture of the program, the algorithms, and data structures used in the game. You’ll also find some issues we ran into and the solution we (the team in charge of the development of the game) created for them. Index Terms—video game, java, libgdx, object-oriented programming, data structures, algorithms, design patterns.
+Este documento tiene como finalidad mostrar en mejor calidad y orden los distintos diagramas de Chen desarrollados para el segundo laboratorio del curso de Bases de Datos Gr1 por lo responsables (sección de contributores), dirigido por el profesor Luis Pablo Soto Chaves.
 
 ## Index
 
@@ -13,9 +13,11 @@ This document is the official documentation for the game Math Sockets. It explai
 - [Bugs](https://github.com/Vivallo04/MathSockets/wiki/Bugs)
 
 ## Contributors
-1. @Vivallo04
-2. @Noemi2002
-3. @Crik845
+1. Cristian Montero @Crik845
+2. Lorenzo Montero
 
 ### References
-“The catalog of design patterns,” Refactoring.Guru. [Online]. Available: https://refactoring.guru/design-patterns/catalog. [Accessed: 24- Sep-2021].
+
+VP Online - Online Drawing Tool. (2019). Visual-Paradigm.com. https://online.visual-paradigm.com/w/uwcnsljs/diagrams/#diagram:workspace=uwcnsljs&proj=0&id=6&type=ChenEntityRelationshipDiagram&width=11&height=8.5&unit=inch&gallery=/repository/7df8465a-3aa3-4660-8682-ed1b94010e47.xml
+
+‌
