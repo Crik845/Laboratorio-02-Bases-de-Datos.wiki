@@ -4,7 +4,7 @@ Este documento tiene como finalidad mostrar en mejor calidad y orden los distint
 
 ## Index
 
-- [Specifications](https://github.com/Vivallo04/MathSockets/wiki/1.-Maintaining-the-Integrity-of-the-Specifications) 
+- [Diagrama de Conferencia](https://github.com/Crik845/Laboratorio-02-Bases-de-Datos/blob/main/Conferencia.png?raw=true) 
 - [Class Diagram](https://github.com/Vivallo04/MathSockets/wiki/Class-Diagram)
 - [Design Patterns used in the solution](https://github.com/Vivallo04/MathSockets/wiki/Design-Patterns)
 - [Game States](https://github.com/Vivallo04/MathSockets/wiki/Main-Game-States)
