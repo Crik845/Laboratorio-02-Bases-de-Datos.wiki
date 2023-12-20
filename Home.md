@@ -1,6 +1,7 @@
 # **Bienvenido al portal del laboratorio 02 de Bases de Datos**
 
-Este documento tiene como finalidad mostrar en mejor calidad y orden los distintos diagramas de Chen desarrollados para el segundo laboratorio del curso de Bases de Datos Gr1 por lo responsables (sección de integrantes), dirigido por el profesor Luis Pablo Soto Chaves.
+
+Este documento tiene como finalidad destacar y optimizar la calidad visual y la disposición ordenada de los variados diagramas de Chen concebidos durante la ejecución del segundo laboratorio del curso de Bases de Datos Gr1. Estos diagramas fueron elaborados por el equipo de responsables, cuyos detalles se encuentran detallados en la sección de integrantes. Este proceso de desarrollo se llevó a cabo bajo la dirección del profesor Luis Pablo Soto Chaves, buscando así elevar el estándar de presentación y comprensión de la información en el contexto del mencionado curso.
 
 ## Index
 
