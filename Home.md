@@ -5,11 +5,13 @@ Este documento tiene como finalidad mostrar en mejor calidad y orden los distint
 ## Index
 
 - [Diagrama de Conferencia](https://github.com/Crik845/Laboratorio-02-Bases-de-Datos/blob/main/Conferencia.png?raw=true) 
-- [Class Diagram](https://github.com/Vivallo04/MathSockets/wiki/Class-Diagram)
-- [Design Patterns used in the solution](https://github.com/Vivallo04/MathSockets/wiki/Design-Patterns)
-- [Game States](https://github.com/Vivallo04/MathSockets/wiki/Main-Game-States)
-- [Data Structures](https://github.com/Vivallo04/MathSockets/wiki/Data-Structures)
-- [Algorithms](https://github.com/Vivallo04/MathSockets/wiki/Algorithms)
+- [Diagrama de Evento](https://github.com/Crik845/Laboratorio-02-Bases-de-Datos/blob/main/Evento.png?raw=true)
+- [Diagrama de Hotel](https://github.com/Crik845/Laboratorio-02-Bases-de-Datos/blob/main/Hotel.png?raw=true)
+- [Diagrama de Orador](https://github.com/Crik845/Laboratorio-02-Bases-de-Datos/blob/main/Orador.png?raw=true)
+- [Diagrama de Participante](https://github.com/Crik845/Laboratorio-02-Bases-de-Datos/blob/main/Participante.png?raw=true)
+- [Diagrama de patrocinador](https://github.com/Crik845/Laboratorio-02-Bases-de-Datos/blob/main/Patrocinador.png?raw=true)
+- [Bugs](https://github.com/Vivallo04/MathSockets/wiki/Bugs)
+- [Bugs](https://github.com/Vivallo04/MathSockets/wiki/Bugs)
 - [Bugs](https://github.com/Vivallo04/MathSockets/wiki/Bugs)
 
 ## Integrantes
