@@ -1,1 +1,0 @@
-[[https://github.com/Crik845/Laboratorio-02-Bases-de-Datos/blob/main/Evento.png?raw=true]]
